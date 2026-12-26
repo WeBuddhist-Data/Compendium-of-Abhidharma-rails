@@ -32,6 +32,8 @@ sub graft { my ($from,$to)=@_; my ($f,$t)=(at($from),at($to)); push @{$t->{kids}
 for my $j (['3.2.2.7','3.2.2.4'],['3.2.2.6','3.2.2.3'],['3.2.2.5','3.2.2.2'], ['3.2.2.1.1.2.2.4','3.2.2.1.1.2.2.3'], ['3.2.1.1.1.9.2.1.2.9','3.2.1.1.1.9.2.1.2.7'],['3.2.1.1.1.9.2.1.2.8','3.2.1.1.1.9.2.1.2.6'], ['3.2.1.1.1.9.2.1.2.4.5.2.2','3.2.1.1.1.9.2.1.2.4.5.2.1.2']){ die "join @$j" unless at($j->[0]) && at($j->[1]); printf "join %s '%s' -> %s '%s'\n",$j->[0],at($j->[0])->{t},$j->[1],at($j->[1])->{t}; graft(@$j) }
 my @n; sub walk { my ($x,$num,$d)=@_; my $i=0; for my $k (@{$x->{kids}}){ $i++; $k->{num}= $num eq ''? $i : "$num.$i"; $k->{d}=$d; push @n,$k; walk($k,$k->{num},$d+1) } } walk($root,'',1);
 open my $h,'<:utf8','c.md' or die; my @src=<$h>; close $h; my $all=join('',@src); $all=~s/[\s།༎༑་༈]+//g;
+our %RETITLE; require "./fix.pl"; my %done; for my $x (@n){ my $k="$x->{l}|$x->{t}"; if(exists $RETITLE{$k}){ $x->{t}=$RETITLE{$k}; $done{$k}=1 } $x->{dec}='-' if $x->{num} eq '3.2.1.1.1.9.2.1.2.4.5.2' }
+print "retitle missed: $_\n" for grep {!$done{$_}} keys %RETITLE;
 my @err; for my $x (@n){ my $t=$x->{t}; push @err,"no shad $x->{num} $t" unless $t=~/(།|[གཀཤ])$/; (my $k=$t)=~s/[\s།༎༑་༈]+//g; push @err,"NOT IN SOURCE $x->{num} L$x->{l} $t" if index($all,$k)<0;
   my $c=@{$x->{kids}}; push @err,"count $x->{num} L$x->{l}: says $x->{dec}, has $c  $t" if $x->{dec}=~/^\d+$/ && $c!=$x->{dec};
   my @k=@{$x->{kids}}; for my $a (0..$#k){ for my $b ($a+1..$#k){ push @err,"possible duplicate $k[$a]{num} L$k[$a]{l} ~ $k[$b]{num} L$k[$b]{l} : $k[$a]{t} | $k[$b]{t}" if $k[$a]{part}!=$k[$b]{part} && sim($k[$a]{t},$k[$b]{t})>=0.6 && (!@{$k[$a]{kids}} && $k[$a]{note}=~/later/) } } }

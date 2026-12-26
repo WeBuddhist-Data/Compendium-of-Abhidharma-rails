@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
+                "file": "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC notes.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།"
+              "title": "ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC notes"
             }
           }
         ]
@@ -201,22 +201,23 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "56c696166a7cde74",
   "lastOpenFiles": [
+    "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC Tree.md",
+    "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC notes.md",
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི།.md",
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
+    "0-INBOX/temp/TX-toc/notes.pl",
+    "0-INBOX/temp/TX-toc/vyofsVTM",
+    "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།",
+    "0-INBOX/temp/TX-toc/eNhu9z1J",
+    "0-INBOX/temp/TX-toc/fix.pl",
     "0-INBOX/temp/TX-toc/ctx.pl",
     "0-INBOX/temp/TX-toc/uA6vmfLf",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི།.md",
     "0-INBOX/temp/TX-toc/9Ge1AqYz",
     "0-INBOX/temp/TX-toc/p4.tsv",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
     "0-INBOX/temp/TX-toc/log.txt",
-    "0-INBOX/temp/TX-toc/report.txt",
-    "0-INBOX/temp/TX-toc/merge.pl",
     "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
-    "0-INBOX/temp/TX-toc/p6.tsv",
-    "0-INBOX/temp/TX-toc/p5.tsv",
-    "0-INBOX/temp/TX-toc/p3fix2.pl",
-    "0-INBOX/temp/TX-toc/7UDze3DL",
     "0-INBOX/temp/TX-toc/BRIEF.md",
     "0-INBOX/temp/TX-toc/c.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
@@ -237,7 +238,6 @@
     "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/property-creator/SKILL.md",
-    "4-SYSTEM/Skills/json-to-source-text/SKILL.md",
-    "4-SYSTEM/Skills/local-wiki-article/SKILL.md"
+    "4-SYSTEM/Skills/json-to-source-text/SKILL.md"
   ]
 }
