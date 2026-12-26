@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
+                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཀུན་ལས་བཏུས་པ། རྩ་བ།"
+              "title": "ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།"
             }
           }
         ]
@@ -201,28 +201,31 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "56c696166a7cde74",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
-    "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
+    "0-INBOX/temp/TX-toc/ctx.pl",
+    "0-INBOX/temp/TX-toc/uA6vmfLf",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི།.md",
+    "0-INBOX/temp/TX-toc/9Ge1AqYz",
+    "0-INBOX/temp/TX-toc/p4.tsv",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
+    "0-INBOX/temp/TX-toc/log.txt",
+    "0-INBOX/temp/TX-toc/report.txt",
+    "0-INBOX/temp/TX-toc/merge.pl",
+    "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
+    "0-INBOX/temp/TX-toc/p6.tsv",
+    "0-INBOX/temp/TX-toc/p5.tsv",
+    "0-INBOX/temp/TX-toc/p3fix2.pl",
+    "0-INBOX/temp/TX-toc/7UDze3DL",
+    "0-INBOX/temp/TX-toc/BRIEF.md",
+    "0-INBOX/temp/TX-toc/c.md",
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།.md",
     "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ་རྩ་བ་བོད་02.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།.md",
     "README.md",
-    "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "gemini-scribe/Prompts/example-expert.md",
-    "gemini-scribe/Scheduled-Tasks",
-    "gemini-scribe/Prompts",
-    "gemini-scribe",
     "CLAUDE.md",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/__pycache__/tipitaka_org_atthakatha.cpython-310.pyc",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/tipitaka_org_atthakatha.py",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
     "4-SYSTEM/Skills/verse-context/SKILL.md",
     "4-SYSTEM/Skills/vault-audit/SKILL.md",
@@ -235,8 +238,6 @@
     "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/property-creator/SKILL.md",
     "4-SYSTEM/Skills/json-to-source-text/SKILL.md",
-    "4-SYSTEM/Skills/local-wiki-article/SKILL.md",
-    "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
-    "4-SYSTEM/Skills/glossary-select/SKILL.md"
+    "4-SYSTEM/Skills/local-wiki-article/SKILL.md"
   ]
 }
