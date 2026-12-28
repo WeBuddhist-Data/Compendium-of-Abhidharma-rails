@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC Tree.md",
+                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC Tree"
+              "title": "ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།"
             }
           }
         ]
@@ -161,13 +161,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -179,9 +179,29 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "216903b0eb97b372",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
+          },
+          {
+            "id": "8094ca0720299aa9",
+            "type": "leaf",
+            "state": {
+              "type": "footnote-list",
+              "state": {},
+              "icon": "list-ordered",
+              "title": "Footnote list"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -203,8 +223,10 @@
   },
   "active": "56c696166a7cde74",
   "lastOpenFiles": [
-    "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC notes.md",
+    "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
+    "1-SOURCES/Text/gnjijCrs",
     "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC Tree.md",
+    "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC notes.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི།.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
     "0-INBOX/temp/TX-toc/notes.pl",
@@ -216,8 +238,6 @@
     "0-INBOX/temp/TX-toc/uA6vmfLf",
     "0-INBOX/temp/TX-toc/9Ge1AqYz",
     "0-INBOX/temp/TX-toc/p4.tsv",
-    "0-INBOX/temp/TX-toc/log.txt",
-    "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
     "0-INBOX/temp/TX-toc/BRIEF.md",
     "0-INBOX/temp/TX-toc/c.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
@@ -237,7 +257,6 @@
     "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
     "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/property-creator/SKILL.md",
-    "4-SYSTEM/Skills/json-to-source-text/SKILL.md"
+    "4-SYSTEM/Skills/property-creator/SKILL.md"
   ]
 }
