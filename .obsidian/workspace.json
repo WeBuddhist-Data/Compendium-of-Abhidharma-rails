@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།.md",
+                "file": "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ། TOC Tree.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།"
+              "title": "ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ། TOC Tree"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།.md",
+                "file": "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ། TOC Tree.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -205,7 +205,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -221,8 +222,9 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "5c9d2705bc2c7914",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ། TOC Tree.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས། TOC Tree.md",
@@ -248,7 +250,6 @@
     "0-INBOX/temp/TX-toc/c.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།.md",
     "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ་རྩ་བ་བོད་02.md",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།.md",
     "README.md",
     "gemini-scribe/Prompts/example-expert.md",
     "CLAUDE.md",
