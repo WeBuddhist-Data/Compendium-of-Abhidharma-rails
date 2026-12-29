@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
+                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཀུན་ལས་བཏུས་པ། རྩ་བ།"
+              "title": "ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
+                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -221,12 +221,14 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "5c9d2705bc2c7914",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས། TOC Tree.md",
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི།.md",
     "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི། TOC Tree.md",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC Tree.md",
     "0-INBOX/Toc",
     "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། Heading ཟིན་བྲིས།.md",
@@ -235,7 +237,6 @@
     "1-SOURCES/Text/gnjijCrs",
     "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC Tree.md",
     "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC notes.md",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
     "0-INBOX/temp/TX-toc/notes.pl",
     "0-INBOX/temp/TX-toc/vyofsVTM",
     "0-INBOX/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།",
@@ -257,7 +258,6 @@
     "4-SYSTEM/Skills/source-property-extractor/SKILL.md",
     "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md",
     "4-SYSTEM/Skills/section-summary-combined/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
-    "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md"
+    "4-SYSTEM/Skills/section-summary-raw/SKILL.md"
   ]
 }
