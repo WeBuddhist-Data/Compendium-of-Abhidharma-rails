@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
+                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།"
+              "title": "ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
+                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -223,8 +223,8 @@
   },
   "active": "5c9d2705bc2c7914",
   "lastOpenFiles": [
-    "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས། TOC Tree.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
+    "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས། TOC Tree.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི།.md",
     "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
