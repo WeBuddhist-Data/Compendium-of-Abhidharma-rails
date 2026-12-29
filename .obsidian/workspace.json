@@ -221,8 +221,9 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "5c9d2705bc2c7914",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ། TOC Tree.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས། TOC Tree.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
@@ -257,7 +258,6 @@
     "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/source-property-extractor/SKILL.md",
     "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-combined/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-raw/SKILL.md"
+    "4-SYSTEM/Skills/section-summary-combined/SKILL.md"
   ]
 }
