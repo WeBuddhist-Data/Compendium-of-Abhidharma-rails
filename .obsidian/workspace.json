@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས། TOC Tree.md",
+                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས། TOC Tree"
+              "title": "ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས། TOC Tree.md",
+                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -223,12 +223,12 @@
   },
   "active": "5c9d2705bc2c7914",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།.md",
+    "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས། TOC Tree.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ། TOC Tree.md",
     "0-INBOX/Toc/X7CjSX5K",
-    "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས། TOC Tree.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།.md",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།.md",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས། TOC Tree.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི།.md",
