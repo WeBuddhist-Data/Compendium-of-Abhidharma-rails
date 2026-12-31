@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།.md",
+                "file": "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།"
+              "title": "ཀུན་ལས་བཏུས་པ། རྩ་བ།"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 325.48169326782227
+    "width": 325.48169326782227,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -161,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།.md",
+                "file": "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -201,7 +202,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -223,15 +224,15 @@
   },
   "active": "5c9d2705bc2c7914",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི།.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས།.md",
-    "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས། TOC Tree.md",
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།.md",
+    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
     "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས།.md",
+    "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་བཤད་པ། རྒྱལ་བའི་སྲས། TOC Tree.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་རྣམ་བཤད། རྒྱལ་བའི་སྲས། TOC Tree.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ། TOC Tree.md",
     "0-INBOX/Toc/X7CjSX5K",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རེད་མདའ་བ།.md",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ།.md",
-    "1-SOURCES/Commentaries/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི།.md",
     "1-SOURCES/Text/ཀུན་ལས་བཏུས་པ། རྩ་བ།.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། བཅོམ་ལྡན་རལ་གྲི། TOC Tree.md",
     "0-INBOX/Toc/ཀུན་ལས་བཏུས་པ་འགྲེལ་བ། རྒྱལ་ཚབ་རྗེ། TOC Tree.md",
